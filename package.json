@@ -1,0 +1,32 @@
+{
+  "name": "ts2mbtfix",
+  "version": "1.0.0",
+  "description": "CLI tool to fix variable import issues in TypeScript to MoonBit conversion",
+  "main": "index.js",
+  "bin": {
+    "ts2mbtfix": "./dist/index.js"
+  },
+  "scripts": {
+    "start": "node ./dist/index.js"
+  },
+  "author": "sennenki",
+  "license": "ISC",
+  "keywords": [
+    "cli",
+    "typescript",
+    "moonbit"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zvmsbackend/ts2mbtfix"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.29.0",
+    "@putout/printer": "^17.1.0"
+  },
+  "type": "module"
+}
